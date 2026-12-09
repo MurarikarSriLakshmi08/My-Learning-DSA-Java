@@ -1,0 +1,55 @@
+# Learning Data Structures and Algorithms in Java
+
+Welcome to my Data Structures and Algorithms learning repository!
+
+This repository documents my journey of strengthening problem-solving skills and mastering DSA concepts using Java.
+
+## 🎯 Objectives
+- Strengthen programming fundamentals using Java.
+- Understand data structures and algorithms.
+- Develop logical and analytical thinking.
+- Solve coding challenges with optimized approaches.
+- Improve time and space complexity analysis.
+- Maintain consistent problem-solving practice.
+
+## 📚 Topics Covered
+
+| No. | Topic | Status |
+|---|---|---|
+| 01 | Java Basics | In Progress |
+| 02 | Arrays | Upcoming |
+| 03 | Strings | Upcoming |
+| 04 | Hashing | Upcoming |
+| 05 | Two Pointers | Upcoming |
+| 06 | Sliding Window | Upcoming |
+| 07 | Linked Lists | Upcoming |
+| 08 | Stacks and Queues | Upcoming |
+| 09 | Binary Search | Upcoming |
+| 10 | Trees | Upcoming |
+| 11 | Graphs | Upcoming |
+| 12 | Backtracking | Upcoming |
+| 13 | Heaps | Upcoming |
+| 14 | Greedy Algorithms | Upcoming |
+| 15 | Dynamic Programming | Upcoming |
+| 16 | Advanced Algorithms | Upcoming |
+
+## 💻 Practice Platforms
+- [LeetCode](https://leetcode.com/)
+
+## 🛠️ Language and Tools
+- Java
+- IntelliJ IDEA / VS Code
+- Git and GitHub
+
+## 📈 Learning Approach
+Each problem will focus on:
+- Problem understanding
+- Approach and logic
+- Java implementation
+- Time complexity
+- Space complexity
+
+## 🌱 Progress
+This repository will be continuously updated as I learn new concepts and solve more challenging problems.
+
+**Consistency, practice, and continuous improvement!**
